@@ -1,0 +1,1 @@
+ultralytics train task=detect model=yolov8n.pt data=/app/yolo_ds/data.yaml epochs=100 imgsz=320 batch=4 project=runs name=exp

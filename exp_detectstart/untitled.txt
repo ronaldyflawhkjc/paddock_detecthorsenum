@@ -1,0 +1,49 @@
+using 2_findpaddock_start.py and output_horse_numbers.txt
+
+Race 1 paddock start time: 0:03:09
+Race 2 paddock start time: 0:36:05
+Race 3 paddock start time: 1:05:31
+Race 4 paddock start time: 1:37:18
+Race 5 paddock start time: 2:05:55
+Race 6 paddock start time: 2:36:33
+Race 7 paddock start time: 3:07:45
+Race 8 paddock start time: 3:40:27
+Race 9 paddock start time: 4:11:34
+Race 10 paddock start time: 4:47:53
+Race 11 paddock start time: 5:22:03
+Race 12 paddock start time: N/A
+
+using 2_findpaddock_start.py and output.txt (v6)
+Race 1 paddock start time: 0:03:05
+Race 2 paddock start time: 0:36:05
+Race 3 paddock start time: 1:05:25
+Race 4 paddock start time: 1:37:20
+Race 5 paddock start time: 2:05:53
+Race 6 paddock start time: 2:36:32
+Race 7 paddock start time: 3:07:45
+Race 8 paddock start time: 3:40:26
+Race 9 paddock start time: 4:13:59
+Race 10 paddock start time: 4:47:48
+Race 11 paddock start time: 5:22:01
+Race 12 paddock start time: N/A
+
+using 2_findpaddock_start.py and output.txt (9c)
+Race 1 paddock start time: 0:03:05
+Race 2 paddock start time: 0:36:05
+Race 3 paddock start time: 1:05:26
+Race 4 paddock start time: 1:37:18
+Race 5 paddock start time: 2:05:53
+Race 6 paddock start time: 2:36:33
+Race 7 paddock start time: 3:07:47
+Race 8 paddock start time: 3:40:26
+Race 9 paddock start time: 4:13:52
+Race 10 paddock start time: 4:47:49
+Race 11 paddock start time: 5:22:00
+Race 12 paddock start time: N/A
+
+capida data:
+# Define race times
+paddock_start_times = ['00:03:00', '00:36:05', '01:05:24', '01:37:16', '02:05:53', '02:36:31', '03:07:43', '03:40:2', '04:14:00', '04:50:15', '05:25:00']
+paddock_end_times = ['00:13:00', '00:42:00', '01:14:30', '01:45:00', '02:13:15', '02:44:00', '03:17:15', '03:48:00', '04:21:15', '04:57:30', '05:33:30']
+post_times = ['00:21:00', '00:51:15', '01:21:30', '01:51:30', '02:21:15', '02:53:00', '03:26:00', '03:58:00', '04:33:00', '05:09:30', '05:43:00']
+payout_times = ['00:28:30', '01:00:00', '01:31:00', '02:00:00', '02:29:00', '03:00:00', '03:35:30', '04:09:30', '04:45:30', '05:17:00', '05:51:15']

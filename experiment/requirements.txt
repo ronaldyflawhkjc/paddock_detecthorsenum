@@ -1,0 +1,13 @@
+torch>=1.10.0  # Ensure compatibility with your CUDA version
+torchvision>=0.11.1
+numpy>=1.23.5
+opencv-python-headless>=4.5.1
+pandas>=1.4.0
+scipy>=1.8.0
+matplotlib>=3.5.1
+seaborn>=0.11.2
+pyyaml>=5.4.1
+tqdm>=4.64.0
+Pillow>=9.4.0
+ruamel.yaml>=0.17.21
+certifi>=2022.12.7
